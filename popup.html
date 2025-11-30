@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LinkedIn Job Blocker</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 10px;
+      width: 300px;
+    }
+    textarea {
+      width: 100%;
+      height: 150px;
+      font-size: 14px;
+    }
+    button {
+      margin-top: 10px;
+      width: 100%;
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+    <h3>Blocked Companies</h3>
+    <textarea id="companies" placeholder="One company per line ( case doesn't matter )"></textarea>
+    <h3>Blocked Locations</h3>
+    <small>You can also just enter part of location. For e.g., 'india' will block 'Haryana, India', and so on</small>
+    <textarea style="margin-top: 5px;" id="locations" placeholder="One location per line (case-insensitive)"></textarea>
+    <button id="save" style="cursor: pointer;border-radius: 20px; background-color: green;font-weight: bold;color: white;border: 2px solid white;">Save</button>
+    <p id="status" style="color: green;"></p>
+    <script src="options.js"></script>
+</body>
+</html>
